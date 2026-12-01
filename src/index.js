@@ -1,4 +1,4 @@
-const VERSION = "v1";
+const VERSION = "v2";
 
 export default {
   async fetch(_request, env) {

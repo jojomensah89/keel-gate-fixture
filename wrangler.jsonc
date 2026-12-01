@@ -1,0 +1,6 @@
+{
+  // Fixture for Keel's live gate: deploy, update, secret rotation, rollback, uninstall.
+  "name": "keel-gate-fixture",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01"
+}
